@@ -1,0 +1,17 @@
+[project]
+name = "img-diff"
+version = "0.1.0"
+description = "Find identical images between two directories"
+readme = "README.md"
+authors = [
+    { name = "i314q159", email = "i314q159@outlook.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+img-diff = "img_diff:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
